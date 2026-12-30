@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation identifies the gokayfem fork. Please also cite the original project at https://github.com/DAMO-NLP-SG/Video-LLaMA."
+title: "Video-LLaMA (gokayfem fork of DAMO-NLP-SG/Video-LLaMA)"
+type: software
+authors:
+  - name: "DAMO-NLP-SG/Video-LLaMA contributors"
+  - given-names: "Gökay"
+    family-names: "Aydoğan"
+    alias: gokayfem
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    orcid: "https://orcid.org/0000-0002-2343-9433"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
+repository-code: "https://github.com/gokayfem/Video-LLaMA"
+url: "https://github.com/gokayfem/Video-LLaMA"
+date-released: 2024-04-18
+license: BSD-3-Clause
